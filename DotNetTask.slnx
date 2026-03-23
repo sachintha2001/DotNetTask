@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="dotnettask.client/dotnettask.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="DotNetTask.Server/DotNetTask.Server.csproj" />
+</Solution>

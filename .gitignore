@@ -1,0 +1,27 @@
+# Visual Studio / IDE
+.vs/
+.vscode/
+
+# .NET
+bin/
+obj/
+publish/
+*.user
+*.suo
+
+# Node
+node_modules/
+dist/
+
+# Build artifacts at repo root
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.staticwebassets.endpoints.json
+
+# Logs / temp
+*.log
+tmp/
+temp/
